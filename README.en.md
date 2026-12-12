@@ -8,7 +8,7 @@
 
 **[English](README.en.md)** · [Русский](README.md)
 
-A World of Warcraft addon that shows which raid members are near you — within 10 yards.
+A World of Warcraft addon that shows which raid members are near you, within 10 yards.
 
 ## Installation
 
@@ -41,4 +41,4 @@ EdemEdemTogether/
 
 ## License
 
-GNU General Public License v3.0 — see [LICENSE](LICENSE).
+GNU General Public License v3.0. See [LICENSE](LICENSE).
